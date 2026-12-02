@@ -16,6 +16,7 @@ import 'pages/pertemuan/p10_native_sensor_page.dart';
 import 'pages/pertemuan/p11_mvvm_page.dart';
 import 'pages/pertemuan/p12_search_menu_page.dart';
 import 'pages/pertemuan/p13_audio_video_page.dart';
+import 'pages/pertemuan/p14_maps_page.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -74,6 +75,7 @@ class MyApp extends StatelessWidget {
         '/p11': (_) => const P11MvvmPage(),
         '/p12': (_) => const P12SearchMenuPage(),
         '/p13': (_) => const P13AudioVideoPage(),
+        '/p14': (_) => const P14MapsPage(),
       },
     );
   }

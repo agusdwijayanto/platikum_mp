@@ -46,6 +46,8 @@ dependencies:
   flutter_local_notifications: ^20.0.0
   video_player:
   audioplayers:
+  flutter_map:
+  latlong2:
 
 dev_dependencies:
   flutter_test:

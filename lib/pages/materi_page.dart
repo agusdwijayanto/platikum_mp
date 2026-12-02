@@ -92,6 +92,13 @@ class MateriPage extends StatelessWidget {
           subtitle: 'Audio dan Video Player',
           route: '/p13',
         ),
+        _materiCard(
+          context,
+          icon: Icons.map,
+          title: 'Pertemuan 14',
+          subtitle: 'Maps API',
+          route: '/p14',
+        ),
       ],
     );
   }
