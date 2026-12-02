@@ -44,6 +44,8 @@ dependencies:
   geolocator: ^13.0.0
   permission_handler: ^12.0.1
   flutter_local_notifications: ^20.0.0
+  video_player:
+  audioplayers:
 
 dev_dependencies:
   flutter_test:
