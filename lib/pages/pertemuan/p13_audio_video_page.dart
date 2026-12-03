@@ -33,7 +33,7 @@ class _P13AudioVideoPageState extends State<P13AudioVideoPage> {
   void _initVideo() {
     _videoController = VideoPlayerController.networkUrl(
       Uri.parse(
-          'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4'),
+          'https://flutter.github.io/assets-for-api-docs/assets/videos/butterfly.mp4'),
     )..initialize().then((_) {
         if (!mounted) return;
         setState(() {
